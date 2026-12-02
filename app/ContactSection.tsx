@@ -173,10 +173,10 @@ export default function ContactSection() {
                 +94 71 017 9842
               </a>
               <a
-                href="tel:+94774207781"
+                href="tel:+94705213419"
                 className={`mt-2 block text-sm font-normal leading-5 text-zinc-400 underline decoration-white/20 underline-offset-4 transition-colors hover:text-[var(--ink)] ${contactSans}`}
               >
-                +94 77 420 7781
+                +94 70 521 3419
               </a>
             </div>
 
